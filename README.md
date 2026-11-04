@@ -1,55 +1,55 @@
-<h1 align="center">Hi, I'm Helber Soares 👋</h1>
+# Olá, sou Helber Soares
 
-<p align="center">
-  <b>Full Stack Developer</b> · Next.js · TypeScript · Node.js · Python (FastAPI) · AI / LLMs
-</p>
+**Desenvolvedor Full Stack | Em busca de uma oportunidade júnior**
 
-<p align="center">
-  📍 Rio de Janeiro, Brazil &nbsp;·&nbsp; 🌐 Fluent in English &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/helber-soares">LinkedIn</a>
-</p>
+React · TypeScript · Next.js · Node.js · Python · PostgreSQL
 
----
+Rio de Janeiro, Brasil · [LinkedIn](https://www.linkedin.com/in/helber-soares)
 
-### 👨‍💻 About me
+Desenvolvo aplicações web que conectam interfaces, APIs REST, autenticação e bancos de dados. Meu portfólio reúne projetos de estudo e soluções para necessidades de negócio, com regras de domínio, testes automatizados e documentação.
 
-Full Stack Developer focused on building complete, production-ready web applications — from database design to deployment — with a strong interest in **AI-powered features**. I work mainly with **Next.js, React, TypeScript, Node.js and Python (FastAPI)**, and I enjoy integrating LLMs (Gemini, OpenAI, local models via Ollama/Whisper) into real products.
+Sou oficial da Marinha do Brasil, formado pela Escola Naval e pós-graduado em Inteligência Artificial pela FGV. Trago dessa trajetória disciplina, organização e trabalho em equipe. Busco uma posição júnior para contribuir com desenvolvimento web e evoluir com revisão de código e colaboração.
 
-Background: Naval Officer (Brazilian Marine Corps) and Postgraduate in **Artificial Intelligence (FGV)**. I bring discipline, ownership and a product mindset to software engineering.
+## Comece por estes projetos
 
-### 🛠️ Tech stack
+Os seis repositórios abaixo têm código público e mostram diferentes partes do meu trabalho. A ordem sugerida de leitura é:
 
-**Frontend:** Next.js · React · TypeScript · Tailwind CSS · shadcn/ui
-**Backend:** Node.js · Express · FastAPI (Python) · REST APIs · NextAuth / Auth.js
-**Databases:** PostgreSQL · Prisma · Drizzle · Firebase · Redis
-**AI / ML:** Gemini · OpenAI · Whisper · Ollama · scikit-learn · PyTorch
-**Infra / Tools:** Docker · Vercel · Cloudflare R2 · Zod · Vitest · Playwright · pytest
+| Ordem | Projeto | O que demonstra |
+| --- | --- | --- |
+| 1 | [Tutor and Professor](https://github.com/helberjf/tutor-professor) | Next.js, TypeScript e FastAPI; autenticação, PostgreSQL, sessões de estudo, repetição espaçada, integração com IA e testes de API e navegador. |
+| 2 | [Rental Book Equipment](https://github.com/helberjf/helberjf-rental-book-equipment) | React e API Express com TypeScript, Prisma e PostgreSQL; reservas de equipamentos e equipe, conflitos de horários, pagamentos registrados e testes das regras de disponibilidade. |
+| 3 | [Prontuário Web](https://github.com/helberjf/prontuario-web) | React, Express e PostgreSQL/Neon; formulários validados no cliente e servidor, sessão em cookie, geração de DOCX, histórico e testes de API e interface. |
+| 4 | [Logs Microservices](https://github.com/helberjf/logs-microservices) | API Node.js/Express, processamento assíncrono com BullMQ/Redis, PostgreSQL, deduplicação na entrada, registro de falhas, métricas, OpenAPI, Docker e testes. |
+| 5 | [Birthday List](https://github.com/helberjf/birthday-list) | Monorepo TypeScript com React e Express; convites, RSVP e painel administrativo, contratos OpenAPI, cliente gerado, validação Zod e camada de persistência. |
+| 6 | [Norwell Brasil / Salmon Website](https://github.com/helberjf/salmon-website) | React, TypeScript e Vite; site institucional multilíngue, responsividade, SEO, testes Playwright, verificações automatizadas de acessibilidade e Docker. |
 
-### 🚀 Featured projects
+Cada README apresenta a configuração e o estágio do projeto. As integrações externas e as funcionalidades em evolução têm seus limites descritos nos respectivos repositórios.
 
-| Project | Description | Live |
-|---|---|---|
-| **E-commerce & Scheduling Platform** | Next.js 16 · Prisma · PostgreSQL · MercadoPago + Pix · Gemini AI · CRM · 40+ REST routes | [Demo](https://vendaprodutosonline.vercel.app) |
-| **Gym Management System (Maquina Team)** | Full platform: store, plans, payments, CRM, scheduling, role-based dashboards | [Demo](https://gym-sistem-maquinateam.vercel.app) |
-| **English Kids Tutor** | Next.js + FastAPI + Gemini + local TTS, quizzes & spaced repetition | [Demo](https://english-tutor-kid.vercel.app) |
-| **AI Media Transcriber** | Next.js + FastAPI · transcription with OpenAI → Gemini → Whisper fallback · Electron desktop | [Repo](https://github.com/helberjf/video-transcript) |
-| **Agenda – Productivity App** | React 19 · Firebase · Node / Vercel Functions · TanStack Query | [Demo](https://agendapratica.vercel.app) |
+## Tecnologias aplicadas
 
-### 📂 Case studies (private projects, public write-ups)
+- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS e Tailwind CSS.
+- **Backend e dados:** Node.js, Express, Python/FastAPI, APIs REST, PostgreSQL, Prisma, Drizzle, Redis e Firebase.
+- **Qualidade e entrega:** Git, Docker, Vercel, GitHub Actions, Vitest e Playwright.
+- **IA aplicada:** integração com modelos de linguagem, validação de respostas e automação de tarefas.
 
-The source code of my two largest projects is private, so I documented their architecture and engineering decisions in dedicated public case studies:
+## Outros projetos para explorar
 
-- **[E-commerce & Services Platform](https://github.com/helberjf/ecommerce-platform-casestudy)** — Next.js 16 · Prisma · PostgreSQL · MercadoPago/Pix · Gemini AI · 40+ REST routes, HMAC webhooks, RBAC. [Live demo](https://vendaprodutosonline.vercel.app)
-- **[Gym Management Platform (Máquina Team)](https://github.com/helberjf/gym-management-casestudy)** — Next.js · Prisma · PostgreSQL · Redis · WhatsApp/Web Push · role-based dashboards & financial reports. [Live demo](https://gym-sistem-maquinateam.vercel.app)
+- [AWS Serverless Orders](https://github.com/helberjf/aws-serverless-orders): API de pedidos em TypeScript com AWS Lambda, API Gateway, DynamoDB, SQS e infraestrutura AWS SAM; projeto em evolução.
+- [Whats AI](https://github.com/helberjf/whatsapp-ai-local): atendimento local, agenda de mensagens, CRM e assistência com IA; inclui demonstração isolada.
+- [Agenda](https://github.com/helberjf/agenda-react-vite): tarefas, calendário e diário com React, Firebase e API autenticada.
+- [Milhas Connect](https://github.com/helberjf/milhas-connect): painel Next.js, fila de pesquisas, PostgreSQL e integração com um auxiliar local.
 
-### 📊 GitHub
+## Estudos de caso públicos
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=helberjf&show_icons=true&hide_border=true&count_private=true" alt="Helber's GitHub stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=helberjf&layout=compact&hide_border=true" alt="Top languages" height="160" />
-</p>
+Para projetos cujo código permanece privado, estes materiais apresentam o contexto e a arquitetura:
 
-### 📫 Get in touch
+- [Gestão de academia — Máquina Team](https://github.com/helberjf/gym-management-casestudy)
+- [E-commerce e serviços](https://github.com/helberjf/ecommerce-platform-casestudy)
 
-- **LinkedIn:** https://www.linkedin.com/in/helber-soares
-- **Location:** Rio de Janeiro, Brazil
+## English
+
+I am a full stack developer seeking a junior role, with practical projects in React, TypeScript, Next.js, Node.js, Python and PostgreSQL. The six repositories above showcase web interfaces, REST APIs, business rules, data persistence and automated testing.
+
+My background includes the Brazilian Navy, the Brazilian Naval Academy and postgraduate studies in Artificial Intelligence at FGV. I am looking to contribute to a development team and grow through code reviews and collaboration.
+
+**Contact:** [LinkedIn — Helber Soares](https://www.linkedin.com/in/helber-soares)
