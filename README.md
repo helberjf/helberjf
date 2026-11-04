@@ -8,7 +8,7 @@ Rio de Janeiro, Brazil · [LinkedIn](https://www.linkedin.com/in/helber-soares)
 
 I build web applications that connect user interfaces, REST APIs, authentication and databases. My portfolio includes business applications, automation and AI integrations, with domain rules, automated tests and documentation.
 
-I work with AWS Lambda, API Gateway, DynamoDB, SQS and AWS SAM to build serverless applications and define infrastructure as code.
+My AWS skills cover serverless development, APIs, messaging, relational and NoSQL databases, access control, monitoring and deployment. I connect these cloud capabilities with full stack application development.
 
 I am a Brazilian Navy officer, a graduate of the Brazilian Naval Academy, and hold a postgraduate degree in Artificial Intelligence from FGV. My background brings discipline, organization, analytical thinking and teamwork. I value clear documentation, code reviews and collaboration.
 
@@ -31,7 +31,8 @@ Each repository documents its setup, current scope and integration requirements.
 
 - **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS and Tailwind CSS.
 - **Backend and data:** Node.js, Express, Python/FastAPI, REST APIs, PostgreSQL, Prisma, Drizzle, Redis and Firebase.
-- **AWS and cloud:** AWS Lambda, API Gateway, DynamoDB, SQS, AWS SAM and Vercel.
+- **AWS applications and data:** Lambda, API Gateway, SQS, S3, DynamoDB and Amazon RDS/Aurora.
+- **AWS security and delivery:** IAM, CloudWatch, AWS SAM and CI/CD.
 - **Quality and delivery:** Git, Docker, GitHub Actions, Vitest and Playwright.
 - **Applied AI:** language-model integrations, response validation and task automation.
 
