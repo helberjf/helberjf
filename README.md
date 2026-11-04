@@ -18,12 +18,12 @@ My portfolio focuses on AWS application development, e-commerce, asynchronous ba
 
 | Order | Project | Engineering highlights |
 | --- | --- | --- |
-| 1 | [AWS Serverless Orders](https://github.com/helberjf/aws-serverless-orders) | TypeScript orders API using AWS Lambda, API Gateway, DynamoDB and SQS, with AWS SAM infrastructure and unit tests. |
+| 1 | [AWS Serverless Orders](https://github.com/helberjf/aws-serverless-orders) | Event-driven TypeScript backend with Lambda, API Gateway, Cognito, DynamoDB, SQS, EventBridge and SNS. Transactional outbox, idempotent processing, recovery and AWS SAM infrastructure. |
 | 2 | [E-commerce & Services Platform](https://github.com/helberjf/ecommerce-platform-casestudy) | Public architecture case study of a private Next.js/TypeScript application with Prisma/PostgreSQL, authentication, payments, scheduling, CRM and AI integration. |
 | 3 | [Logs Microservices](https://github.com/helberjf/logs-microservices) | Node.js/Express, asynchronous processing with BullMQ/Redis, PostgreSQL, ingestion deduplication, failure tracking, search, metrics, OpenAPI, Docker and tests. |
 | 4 | [Tutor and Professor](https://github.com/helberjf/tutor-professor) | Next.js, TypeScript and FastAPI; authentication, PostgreSQL, persistent study sessions, spaced repetition, AI integrations, API tests and browser tests. |
 
-Each repository documents its scope and setup. The AWS order-processing workflow is being expanded; the e-commerce repository is a case study, with application source code kept private.
+Each repository includes an architecture walkthrough, setup instructions, tradeoffs and verification scope. The AWS project separates its passing local validation from live AWS behavior that still needs deployment verification. The e-commerce repository is a public case study; application source code remains private.
 
 ## SaaS product: Mapa Hóspede
 
@@ -31,12 +31,22 @@ I develop **Mapa Hóspede**, a SaaS platform for accommodation hosts to create d
 
 Built with **React, TypeScript, Express, PostgreSQL and Drizzle**, the product brings together public guest guides, host dashboards, Stripe subscriptions, multilingual content, media storage and calendar synchronization. Its source code is private.
 
+[Explore Mapa Hóspede](https://mapahospede.com.br).
+
+## Engineering choices and tradeoffs
+
+- **Reliable asynchronous workflows:** the AWS project pairs business updates with durable outbox records. This improves recovery but adds publication, deduplication and retry logic; at-least-once delivery still requires idempotent consumers.
+- **Clear service boundaries:** Logs Microservices moves ingestion work to BullMQ/Redis so the API can acknowledge before processing finishes. The tradeoff is eventual consistency and additional queue/database operations.
+- **A shared application where the domain fits:** Mapa Hóspede shares one TypeScript/Express application across persistent and serverless entry points. This keeps product rules together while requiring deliberate handling of database connections, function lifetimes and scheduled work.
+
+The project READMEs explain these choices alongside their costs, limitations and source references.
+
 ## Technologies
 
 - **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS and Tailwind CSS.
 - **Backend and data:** Node.js, Express, Python/FastAPI, REST APIs, PostgreSQL, Prisma, Drizzle, Redis and Firebase.
-- **AWS applications and data:** Lambda, API Gateway, SQS, S3, DynamoDB and Amazon RDS/Aurora.
-- **AWS security and delivery:** IAM, CloudWatch, AWS SAM and CI/CD.
+- **AWS applications and data:** Lambda, API Gateway, SQS, SNS, EventBridge, S3, DynamoDB and Amazon RDS/Aurora.
+- **AWS security and delivery:** Cognito, IAM, CloudWatch, AWS SAM and CI/CD.
 - **Quality and delivery:** Git, Docker, GitHub Actions, Vitest and Playwright.
 - **Applied AI:** language-model integrations, response validation and task automation.
 
