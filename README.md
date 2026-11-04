@@ -1,55 +1,52 @@
-# Olá, sou Helber Soares
+# Hi, I'm Helber Soares
 
-**Desenvolvedor Full Stack | Em busca de uma oportunidade júnior**
+**Full Stack Developer**
 
-React · TypeScript · Next.js · Node.js · Python · PostgreSQL
+React · TypeScript · Next.js · Node.js · Python · PostgreSQL · AWS
 
-Rio de Janeiro, Brasil · [LinkedIn](https://www.linkedin.com/in/helber-soares)
+Rio de Janeiro, Brazil · [LinkedIn](https://www.linkedin.com/in/helber-soares)
 
-Desenvolvo aplicações web que conectam interfaces, APIs REST, autenticação e bancos de dados. Meu portfólio reúne projetos de estudo e soluções para necessidades de negócio, com regras de domínio, testes automatizados e documentação.
+I build web applications that connect user interfaces, REST APIs, authentication and databases. My portfolio includes business applications, automation and AI integrations, with domain rules, automated tests and documentation.
 
-Sou oficial da Marinha do Brasil, formado pela Escola Naval e pós-graduado em Inteligência Artificial pela FGV. Trago dessa trajetória disciplina, organização e trabalho em equipe. Busco uma posição júnior para contribuir com desenvolvimento web e evoluir com revisão de código e colaboração.
+I work with AWS Lambda, API Gateway, DynamoDB, SQS and AWS SAM to build serverless applications and define infrastructure as code.
 
-## Comece por estes projetos
+I am a Brazilian Navy officer, a graduate of the Brazilian Naval Academy, and hold a postgraduate degree in Artificial Intelligence from FGV. My background brings discipline, organization, analytical thinking and teamwork. I value clear documentation, code reviews and collaboration.
 
-Os seis repositórios abaixo têm código público e mostram diferentes partes do meu trabalho. A ordem sugerida de leitura é:
+## Featured projects
 
-| Ordem | Projeto | O que demonstra |
+These six public repositories show different aspects of my work. Suggested reading order:
+
+| Order | Project | Engineering highlights |
 | --- | --- | --- |
-| 1 | [Tutor and Professor](https://github.com/helberjf/tutor-professor) | Next.js, TypeScript e FastAPI; autenticação, PostgreSQL, sessões de estudo, repetição espaçada, integração com IA e testes de API e navegador. |
-| 2 | [Rental Book Equipment](https://github.com/helberjf/helberjf-rental-book-equipment) | React e API Express com TypeScript, Prisma e PostgreSQL; reservas de equipamentos e equipe, conflitos de horários, pagamentos registrados e testes das regras de disponibilidade. |
-| 3 | [Prontuário Web](https://github.com/helberjf/prontuario-web) | React, Express e PostgreSQL/Neon; formulários validados no cliente e servidor, sessão em cookie, geração de DOCX, histórico e testes de API e interface. |
-| 4 | [Logs Microservices](https://github.com/helberjf/logs-microservices) | API Node.js/Express, processamento assíncrono com BullMQ/Redis, PostgreSQL, deduplicação na entrada, registro de falhas, métricas, OpenAPI, Docker e testes. |
-| 5 | [Birthday List](https://github.com/helberjf/birthday-list) | Monorepo TypeScript com React e Express; convites, RSVP e painel administrativo, contratos OpenAPI, cliente gerado, validação Zod e camada de persistência. |
-| 6 | [Norwell Brasil / Salmon Website](https://github.com/helberjf/salmon-website) | React, TypeScript e Vite; site institucional multilíngue, responsividade, SEO, testes Playwright, verificações automatizadas de acessibilidade e Docker. |
+| 1 | [Tutor and Professor](https://github.com/helberjf/tutor-professor) | Next.js, TypeScript and FastAPI; authentication, PostgreSQL, persistent study sessions, spaced repetition, AI integrations, API tests and browser tests. |
+| 2 | [Rental Book Equipment](https://github.com/helberjf/helberjf-rental-book-equipment) | React and an Express/TypeScript API with Prisma and PostgreSQL; equipment and staff bookings, scheduling conflicts, recorded payments and availability-rule tests. |
+| 3 | [Prontuario Web](https://github.com/helberjf/prontuario-web) | React, Express and PostgreSQL/Neon; client and server validation, cookie authentication, DOCX generation, history, API tests and UI tests. |
+| 4 | [Logs Microservices](https://github.com/helberjf/logs-microservices) | Node.js/Express, asynchronous processing with BullMQ/Redis, PostgreSQL, ingestion deduplication, failure tracking, metrics, OpenAPI, Docker and tests. |
+| 5 | [Birthday List](https://github.com/helberjf/birthday-list) | TypeScript monorepo with React and Express; invitations, RSVP, admin tools, OpenAPI contracts, a generated client, Zod validation and a persistence layer. |
+| 6 | [Norwell Brasil / Salmon Website](https://github.com/helberjf/salmon-website) | React, TypeScript and Vite; multilingual corporate website, responsive UI, SEO, Playwright tests, automated accessibility checks and Docker. |
 
-Cada README apresenta a configuração e o estágio do projeto. As integrações externas e as funcionalidades em evolução têm seus limites descritos nos respectivos repositórios.
+Each repository documents its setup, current scope and integration requirements.
 
-## Tecnologias aplicadas
+## Technologies
 
-- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS e Tailwind CSS.
-- **Backend e dados:** Node.js, Express, Python/FastAPI, APIs REST, PostgreSQL, Prisma, Drizzle, Redis e Firebase.
-- **Qualidade e entrega:** Git, Docker, Vercel, GitHub Actions, Vitest e Playwright.
-- **IA aplicada:** integração com modelos de linguagem, validação de respostas e automação de tarefas.
+- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS and Tailwind CSS.
+- **Backend and data:** Node.js, Express, Python/FastAPI, REST APIs, PostgreSQL, Prisma, Drizzle, Redis and Firebase.
+- **AWS and cloud:** AWS Lambda, API Gateway, DynamoDB, SQS, AWS SAM and Vercel.
+- **Quality and delivery:** Git, Docker, GitHub Actions, Vitest and Playwright.
+- **Applied AI:** language-model integrations, response validation and task automation.
 
-## Outros projetos para explorar
+## More projects
 
-- [AWS Serverless Orders](https://github.com/helberjf/aws-serverless-orders): API de pedidos em TypeScript com AWS Lambda, API Gateway, DynamoDB, SQS e infraestrutura AWS SAM; projeto em evolução.
-- [Whats AI](https://github.com/helberjf/whatsapp-ai-local): atendimento local, agenda de mensagens, CRM e assistência com IA; inclui demonstração isolada.
-- [Agenda](https://github.com/helberjf/agenda-react-vite): tarefas, calendário e diário com React, Firebase e API autenticada.
-- [Milhas Connect](https://github.com/helberjf/milhas-connect): painel Next.js, fila de pesquisas, PostgreSQL e integração com um auxiliar local.
+- [AWS Serverless Orders](https://github.com/helberjf/aws-serverless-orders): TypeScript orders API with Lambda, API Gateway, DynamoDB, SQS, AWS SAM infrastructure and unit tests. The processing workflow is under active development.
+- [Whats AI](https://github.com/helberjf/whatsapp-ai-local): local messaging automation, scheduling, CRM and AI assistance, with an isolated demo.
+- [Agenda](https://github.com/helberjf/agenda-react-vite): tasks, calendar and journal using React, Firebase and an authenticated API.
+- [Milhas Connect](https://github.com/helberjf/milhas-connect): Next.js dashboard, search queue, PostgreSQL and a local helper integration.
 
-## Estudos de caso públicos
+## Public case studies
 
-Para projetos cujo código permanece privado, estes materiais apresentam o contexto e a arquitetura:
+For projects with private source code, these materials describe the business context and architecture:
 
-- [Gestão de academia — Máquina Team](https://github.com/helberjf/gym-management-casestudy)
-- [E-commerce e serviços](https://github.com/helberjf/ecommerce-platform-casestudy)
-
-## English
-
-I am a full stack developer seeking a junior role, with practical projects in React, TypeScript, Next.js, Node.js, Python and PostgreSQL. The six repositories above showcase web interfaces, REST APIs, business rules, data persistence and automated testing.
-
-My background includes the Brazilian Navy, the Brazilian Naval Academy and postgraduate studies in Artificial Intelligence at FGV. I am looking to contribute to a development team and grow through code reviews and collaboration.
+- [Gym Management — Maquina Team](https://github.com/helberjf/gym-management-casestudy)
+- [E-commerce and Services](https://github.com/helberjf/ecommerce-platform-casestudy)
 
 **Contact:** [LinkedIn — Helber Soares](https://www.linkedin.com/in/helber-soares)
