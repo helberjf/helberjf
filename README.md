@@ -23,7 +23,7 @@ My portfolio focuses on AWS application development, e-commerce, asynchronous ba
 | 3 | [Logs Microservices](https://github.com/helberjf/logs-microservices) | Node.js/Express, asynchronous processing with BullMQ/Redis, PostgreSQL, ingestion deduplication, failure tracking, search, metrics, OpenAPI, Docker and tests. |
 | 4 | [Tutor and Professor](https://github.com/helberjf/tutor-professor) | Next.js, TypeScript and FastAPI; authentication, PostgreSQL, persistent study sessions, spaced repetition, AI integrations, API tests and browser tests. |
 
-Each repository includes an architecture walkthrough, setup instructions, tradeoffs and verification scope. The AWS project separates its passing local validation from live AWS behavior that still needs deployment verification. The e-commerce repository is a public case study; application source code remains private.
+The project READMEs explain architecture, tradeoffs and verification scope, with setup instructions where application source is available. The AWS project separates its passing local validation from live AWS behavior that still needs deployment verification. The e-commerce repository is a public case study; application source code remains private.
 
 ## SaaS product: Mapa Hóspede
 
