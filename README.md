@@ -6,7 +6,7 @@ React · TypeScript · Next.js · Node.js · Python · PostgreSQL · AWS
 
 Rio de Janeiro, Brazil · [LinkedIn](https://www.linkedin.com/in/helber-soares)
 
-I build web applications that connect user interfaces, REST APIs, authentication and databases. My portfolio includes business applications, SaaS products, automation and AI integrations, with domain rules, automated tests and documentation.
+I build web applications that connect user interfaces, REST APIs, authentication and databases. My portfolio includes business applications, web products, automation and AI integrations, with domain rules, automated tests and documentation.
 
 My AWS skills cover serverless development, APIs, messaging, relational and NoSQL databases, access control, monitoring and deployment. I connect these cloud capabilities with full stack application development.
 
@@ -25,11 +25,11 @@ My portfolio focuses on AWS application development, e-commerce, asynchronous ba
 
 The project READMEs explain architecture, tradeoffs and verification scope, with setup instructions where application source is available. The AWS project separates its passing local validation from live AWS behavior that still needs deployment verification. The e-commerce repository is a public case study; application source code remains private.
 
-## SaaS product: Mapa Hóspede
+## Product work: Mapa Hóspede
 
-I develop **Mapa Hóspede**, a SaaS platform for accommodation hosts to create digital guest guides and manage their properties. Hosts organize accommodation details in a dashboard and share guides through links, QR codes or individual invitations.
+I contribute to **Mapa Hóspede**, a platform for accommodation hosts to create digital guest guides and manage their properties. Hosts organize accommodation details in a dashboard and share guides through links, QR codes or individual invitations.
 
-Built with **React, TypeScript, Express, PostgreSQL and Drizzle**, the product brings together public guest guides, host dashboards, Stripe subscriptions, multilingual content, media storage and calendar synchronization. Its source code is private.
+My work spans the **React and TypeScript** interface, the **Express** API and the **PostgreSQL/Drizzle** data layer, across public guest guides, host dashboards, Stripe subscriptions, multilingual content, media storage and calendar synchronization. The source code is private.
 
 [Explore Mapa Hóspede](https://mapahospede.com.br).
 
