@@ -29,7 +29,7 @@ The project READMEs explain architecture, tradeoffs and verification scope, with
 
 I am the lead developer of **Mapa Hóspede**, a platform for accommodation hosts to create digital guest guides and manage their properties. Hosts organize accommodation details in a dashboard and share guides through links, QR codes or individual invitations.
 
-I lead development across the **React and TypeScript** interface, the **Express** API and the **PostgreSQL/Drizzle** data layer, across public guest guides, host dashboards, Stripe subscriptions, multilingual content, media storage and calendar synchronization. The source code is private.
+I lead development across the **React and TypeScript** interface, the **Express** API and the **PostgreSQL/Drizzle** data layer, covering public guest guides, host dashboards, Stripe subscriptions, multilingual content, media storage and calendar synchronization. The source code is private.
 
 [Explore Mapa Hóspede](https://mapahospede.com.br).
 
